@@ -127,7 +127,7 @@ Python-powered subscription workflows with multilingual confirmation and unsubsc
 </picture>
 
 <!-- STATS:START -->
-<sub>Last successful refresh: 2026-12-20T12:42:39Z · Scheduled every 6 hours.</sub>
+<sub>Last successful refresh: 2026-12-20T21:49:11Z · Scheduled every 6 hours.</sub>
 <!-- STATS:END -->
 
 <sub>Language usage describes repository content. Some professional work may not be represented in public statistics.</sub>
